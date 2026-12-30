@@ -739,7 +739,7 @@ const styles = {
   },
   hero: {
     minHeight: '650px',
-    background: 'radial-gradient(ellipse at 80% 25%, rgba(0, 102, 255, 0.22) 0%, rgba(6, 8, 13, 0.95) 70%)',
+    background: `linear-gradient(90deg, rgba(6, 8, 13, 0.97) 0%, rgba(6, 8, 13, 0.88) 48%, rgba(6, 8, 13, 0.68) 100%), url('https://plus.unsplash.com/premium_photo-1722945655480-dcabf331faeb?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center center / cover no-repeat`,
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'space-between',
