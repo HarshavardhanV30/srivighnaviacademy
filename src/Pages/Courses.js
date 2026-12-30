@@ -1,6 +1,5 @@
 import React, { useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import Header from "../components/Header";
 import javaLogo from "../assets/Java-Logo.png";
 import pythonLogo from "../assets/python logo.jpeg";
 import javaFullStack from "../assets/java-fullstack.jpg";
@@ -5406,7 +5405,7 @@ export default function Courses() {
   return (
     <>
       <style>{coursePageCss}</style>
-      <Header />
+    
       <main style={s.page}>
         <section className="course-hero" style={s.hero}>
           <div style={s.container}>
